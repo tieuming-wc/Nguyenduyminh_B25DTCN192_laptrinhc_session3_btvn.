@@ -1,0 +1,53 @@
+#include <stdio.h>
+
+int main() {
+    char name1[20] = "Nguyen Van A";
+    char name2[20] = "Nguyen Van B";
+    char name3[20] = "Nguyen Van C";
+    char name4[20] = "Nguyen Van D";
+    char name5[20] = "Nguyen Van E";
+    char name6[20] = "Nguyen Van F";
+    char name7[20] = "Nguyen Van G";
+    char name8[20] = "Nguyen Van H";
+    char name9[20] = "Nguyen Van I";
+    char name10[20] = "Nguyen Van K";
+    int tuoi1 = 20, tuoi2 = 21, tuoi3 = 18, tuoi4 = 19, tuoi5 = 22;
+    int tuoi6 = 21, tuoi7 = 23, tuoi8 = 19, tuoi9 = 18, tuoi10 = 21;
+    char sdt1[20] = "0904488481";
+    char sdt2[20] = "0904488482";
+    char sdt3[20] = "0904488483";
+    char sdt4[20] = "0904488484";
+    char sdt5[20] = "0904488485";
+    char sdt6[20] = "0904488486";
+    char sdt7[20] = "0904488487";
+    char sdt8[20] = "0904488488";
+    char sdt9[20] = "0904488489";
+    char sdt10[20] = "0904488490";
+    char email1[30] = "anv@rikkeiacademy.com";
+    char email2[30] = "bnv@rikkeiacademy.com";
+    char email3[30] = "cnv@rikkeiacademy.com";
+    char email4[30] = "dnv@rikkeiacademy.com";
+    char email5[30] = "env@rikkeiacademy.com";
+    char email6[30] = "fnv@rikkeiacademy.com";
+    char email7[30] = "gnv@rikkeiacademy.com";
+    char email8[30] = "hnv@rikkeiacademy.com";
+    char email9[30] = "inv@rikkeiacademy.com";
+    char email10[30] = "knv@rikkeiacademy.com";
+    printf("-----------------------------------------------------------------------\n");
+    printf("|                      DANH SACH SINH VIEN                            |\n");
+    printf("-----------------------------------------------------------------------\n");
+    printf("| STT | Ho va ten      | Tuoi | So dien thoai | Email                 |\n");
+    printf("-----------------------------------------------------------------------\n");
+    printf("|  1  | %-14s |  %2d  | %-12s | %-22s |\n", name1, tuoi1, sdt1, email1);
+    printf("|  2  | %-14s |  %2d  | %-12s | %-22s |\n", name2, tuoi2, sdt2, email2);
+    printf("|  3  | %-14s |  %2d  | %-12s | %-22s |\n", name3, tuoi3, sdt3, email3);
+    printf("|  4  | %-14s |  %2d  | %-12s | %-22s |\n", name4, tuoi4, sdt4, email4);
+    printf("|  5  | %-14s |  %2d  | %-12s | %-22s |\n", name5, tuoi5, sdt5, email5);
+    printf("|  6  | %-14s |  %2d  | %-12s | %-22s |\n", name6, tuoi6, sdt6, email6);
+    printf("|  7  | %-14s |  %2d  | %-12s | %-22s |\n", name7, tuoi7, sdt7, email7);
+    printf("|  8  | %-14s |  %2d  | %-12s | %-22s |\n", name8, tuoi8, sdt8, email8);
+    printf("|  9  | %-14s |  %2d  | %-12s | %-22s |\n", name9, tuoi9, sdt9, email9);
+    printf("| 10  | %-14s |  %2d  | %-12s | %-22s |\n", name10, tuoi10, sdt10, email10);
+    printf("------------------------------------------------------------------------\n");
+    return 0;
+}
